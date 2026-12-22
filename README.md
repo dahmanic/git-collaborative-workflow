@@ -2,4 +2,4 @@
 
 A practice project for learning Git and GitHub.
 
-Project status: startergit init
+Project status: footer completed
