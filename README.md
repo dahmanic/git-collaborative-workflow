@@ -2,4 +2,4 @@
 
 A practice project for learning Git and GitHub.
 
-Project status: footer completed
+Project status: header and footer completed
