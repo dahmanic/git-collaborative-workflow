@@ -1,0 +1,26 @@
+
+{
+  "name": "git-collaborative-workflow",
+  "version": "1.0.0",
+  "description": "A practice project for learning Git and GitHub.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "lint": "markdownlint-cli2 README.md"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dahmanic/git-collaborative-workflow.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dahmanic/git-collaborative-workflow/issues"
+  },
+  "homepage": "https://github.com/dahmanic/git-collaborative-workflow#readme",
+  "devDependencies": {
+    "markdownlint-cli2": "^0.25.0"
+  }
+}
